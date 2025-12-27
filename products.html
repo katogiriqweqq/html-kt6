@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Мини-Магазин — Товар</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container topbar">
+      <a class="brand" href="index.html">
+        <span class="logo" aria-hidden="true"></span>
+        <span>Мини-Магазин</span>
+      </a>
+
+      <nav aria-label="Навигация">
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a class="active" href="product.html">Товар</a></li>
+          <li><a href="about.html">О магазине</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="card">
+      <div class="card-body">
+        <span class="badge">Артикул: AB-101</span>
+        <h1 style="margin:10px 0 6px;">AirBeat Lite</h1>
+        <p class="muted" style="margin:0 0 14px;">Беспроводные наушники для учебы, звонков и музыки.</p>
+
+        <div class="hr"></div>
+
+        <div class="grid" style="grid-template-columns: 1.2fr .8fr;">
+          <section class="card" style="margin:0;">
+            <div class="card-body">
+              <h2 style="margin:0 0 10px;">Описание</h2>
+              <ul style="margin:0; padding-left:18px;">
+                <li>Подключение: Bluetooth.</li>
+                <li>Микрофон для звонков.</li>
+                <li>Зарядный кейс в комплекте.</li>
+                <li>Подходит для телефона и ноутбука.</li>
+              </ul>
+              <p class="note" style="margin:12px 0 0;">
+                Это учебная страница: кнопка «Купить» без реальной корзины.
+              </p>
+            </div>
+          </section>
+
+          <aside class="card" style="margin:0;">
+            <div class="card-body">
+              <h2 style="margin:0 0 10px;">Покупка</h2>
+              <p style="margin:0 0 8px;"><span class="price" style="font-size:26px;">2 990 ₽</span></p>
+              <p class="muted" style="margin:0 0 14px;">В наличии: да</p>
+              <div class="btn-row">
+                <button class="btn btn-primary" type="button">Купить</button>
+                <a class="btn" href="catalog.html">Назад в каталог</a>
+              </div>
+              <div class="hr"></div>
+              <p class="muted" style="margin:0;">Доставка: самовывоз / курьер (пример).</p>
+            </div>
+          </aside>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div>© 2025 Мини-Магазин.</div>
+    </div>
+  </footer>
+</body>
+</html>
